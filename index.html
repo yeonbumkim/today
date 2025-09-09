@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 운세</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 오늘의 운세</h1>
+            <p class="date">2025년 9월 9일</p>
+        </header>
+        
+        <div class="input-section">
+            <h2>생년월일을 입력하세요</h2>
+            <div class="input-group">
+                <input type="date" id="birthdate" required>
+                <button type="button" id="fortuneBtn" onclick="generateFortune()">운세 보기</button>
+            </div>
+        </div>
+        
+        <div class="result-section" id="resultSection" style="display: none;">
+            <h3>당신의 오늘 운세</h3>
+            <div class="fortune-card">
+                <div class="fortune-category">
+                    <span class="category-icon">💰</span>
+                    <h4>재물운</h4>
+                    <p id="moneyFortune"></p>
+                </div>
+                <div class="fortune-category">
+                    <span class="category-icon">❤️</span>
+                    <h4>연애운</h4>
+                    <p id="loveFortune"></p>
+                </div>
+                <div class="fortune-category">
+                    <span class="category-icon">💼</span>
+                    <h4>사업운</h4>
+                    <p id="businessFortune"></p>
+                </div>
+                <div class="fortune-category">
+                    <span class="category-icon">🏥</span>
+                    <h4>건강운</h4>
+                    <p id="healthFortune"></p>
+                </div>
+            </div>
+            <div class="lucky-section">
+                <h4>🍀 오늘의 행운</h4>
+                <div class="lucky-items">
+                    <p><strong>행운의 번호:</strong> <span id="luckyNumber"></span></p>
+                    <p><strong>행운의 색깔:</strong> <span id="luckyColor"></span></p>
+                    <p><strong>조심할 시간:</strong> <span id="cautiousTime"></span></p>
+                </div>
+            </div>
+            
+            <div class="summary-section">
+                <h4>🌟 오늘의 종합 운세</h4>
+                <div class="summary-content">
+                    <p id="overallSummary"></p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>All rights reserved by iuinna.com</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
